@@ -1,0 +1,111 @@
+:root{
+  --page-bg: #eef0f2;
+  --card-bg: #ffffff;
+  --heading: #1c1f33;
+  --label: #1c1c1c;
+  --field-bg: #f5f6f7;
+  --field-border: #e1e2e5;
+  --placeholder: #a8abb1;
+  --green: #2e6b34;
+  --green-dark: #244f28;
+}
+
+body{
+  background: var(--page-bg);
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+.reg-card{
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 36px 28px 32px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.reg-title{
+  color: var(--heading);
+  font-weight: 800;
+  font-size: 1.7rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-label{
+  color: var(--label);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.form-control, .form-select{
+  background-color: var(--field-bg);
+  border: 1px solid var(--field-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: #1c1c1c;
+}
+
+.form-control:focus, .form-select:focus{
+  background-color: var(--field-bg);
+  border-color: var(--green);
+  box-shadow: 0 0 0 0.15rem rgba(46,107,52,0.15);
+}
+
+.form-select:disabled{
+  color: var(--placeholder);
+}
+
+.mb-field{
+  margin-bottom: 22px;
+}
+
+.btn-register{
+  background-color: var(--green);
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 14px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.btn-register:hover{
+  background-color: var(--green-dark);
+  color: #fff;
+}
+
+.btn-register:disabled{
+  opacity: 0.65;
+}
+
+#formMsg{
+  font-size: 0.9rem;
+}
+
+/* Success state shown after a valid submit */
+.d-none{
+  display: none;
+}
+
+.success-check{
+  width: 64px;
+  height: 64px;
+  line-height: 64px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-size: 2rem;
+  margin: 10px auto 18px;
+}
+
+.success-text{
+  color: var(--heading);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}

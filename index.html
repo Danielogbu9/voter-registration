@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voter's Card Registration</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="reg-card">
+    <h1 class="reg-title" id="regTitle">Voter's Card Registration</h1>
+
+    <form id="voterForm" novalidate>
+
+      <div class="mb-field">
+        <label class="form-label" for="firstName">First Name</label>
+        <input type="text" class="form-control" id="firstName" required>
+      </div>
+
+      <div class="mb-field">
+        <label class="form-label" for="lastName">Last Name</label>
+        <input type="text" class="form-control" id="lastName" required>
+      </div>
+
+      <div class="mb-field">
+        <label class="form-label" for="otherName">Other Name</label>
+        <input type="text" class="form-control" id="otherName">
+      </div>
+
+      <div class="mb-field">
+        <label class="form-label" for="state">State of Origin</label>
+        <select class="form-select" id="state" required>
+          <option value="" selected>Select State</option>
+        </select>
+      </div>
+
+      <div class="mb-field">
+        <label class="form-label" for="lga">LGA</label>
+        <select class="form-select" id="lga" required disabled>
+          <option value="" selected>Select State First</option>
+        </select>
+      </div>
+
+      <div class="mb-field">
+        <label class="form-label" for="pollingUnit">Polling Unit</label>
+        <select class="form-select" id="pollingUnit" required disabled>
+          <option value="" selected>Select LGA First</option>
+        </select>
+      </div>
+
+      <div id="formMsg" class="mb-3"></div>
+
+      <button type="submit" class="btn-register" id="submitBtn">Register</button>
+    </form>
+
+    <div id="successState" class="text-center d-none">
+      <div class="success-check">&#10003;</div>
+      <p class="success-text">Registration successful</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 Voter's Card Registration. All rights reserved.</p>
+    <p>Designed by DANIEL OGBU</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
